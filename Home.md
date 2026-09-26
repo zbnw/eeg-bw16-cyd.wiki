@@ -6,6 +6,8 @@
 
 当前源码版本为 **0.2.0（2026-09-26）**。项目设备曾上传该版本固件，但其他硬件需要自行构建、烧录和验证；源码构建通过不等于每块板上的运行结果均已确认。完整升级与验收步骤见[0.2.0 升级、回退与验收](https://github.com/zbnw/eeg-bw16-cyd/wiki/0.2%E5%8D%87%E7%BA%A7%E4%B8%8E%E9%AA%8C%E6%94%B6)。
 
+完整中文说明也已整理在[项目 Wiki](https://github.com/zbnw/eeg-bw16-cyd/wiki)，可以从首页按“入门、数据与排障、协议与开发、硬件与维护”逐步阅读。
+
 ## 它是如何工作的
 
 ```text
@@ -109,6 +111,7 @@ arduino-cli compile --fqbn realtek:AmebaD:Ai-Thinker_BW16 --libraries libraries 
 | `tools/`、`tests/` | 网关、采集、构建、分析与合成测试 |
 | `web/` | 演示、实时和历史回放共用界面 |
 | `docs/`、`hardware/` | 使用、协议、硬件与安全说明 |
+| `wiki/` | 从仓库文档生成并发布到 GitHub Wiki 的中文页面 |
 
 `.build/`、工具链、虚拟环境、个人采集、烧录日志和备份不随公开源码发布；`AGENTS.md` 仅供本地使用。发布边界见[GitHub 发布检查](https://github.com/zbnw/eeg-bw16-cyd/wiki/%E5%8F%91%E5%B8%83%E4%B8%8E%E8%B5%84%E6%96%99%E8%BE%B9%E7%95%8C)。代码与文档按仓库中的 [GNU GPL v3 许可证](https://github.com/zbnw/eeg-bw16-cyd/blob/main/LICENSE) 发布。
 
